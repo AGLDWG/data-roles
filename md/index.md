@@ -16,7 +16,7 @@ Element | Value
 [Creator](https://schema.org/creator) | [Nicholas J. Car](http://orcid.org/0000-0002-8742-7730)
 [Publisher](https://schema.org/publisher) | [Australian Government Linked Data Working Group](https://linked.data.gov.au)
 [Created](https://schema.org/dateCreated) | 28th Feb 2024
-[Modified](https://schema.org/dateModified) | 8th Jul 2025
+[Modified](https://schema.org/dateModified) | 30th Dec 2026
 [Issued](https://schema.org/dateIssued) | 28th Feb 2024
 [Description](https://schema.org/description) | The roles that Agents - People and Organisations - play in relation to data. This is an extended and Semantic Web version of the International Organisation for Standardization's [ISO19115-1 standard](https://www.iso.org/standard/53798.html).
 Repository | <https://github.com/AGLDWG/data-roles>
@@ -34,6 +34,7 @@ Extending | This vocabulary may be extended to define new roles. Please contact 
 * [distributor]({{ site.baseurl }}/distributor)
 * [editor]({{ site.baseurl }}/editor)
 * [funder]({{ site.baseurl }}/funder)
+* [identifier authority]({{ site.baseurl }}/identifierAuthority)
 * [mediator]({{ site.baseurl }}/mediator)
 * [originator]({{ site.baseurl }}/originator)
 * [owner]({{ site.baseurl }}/owner)
