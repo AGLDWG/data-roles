@@ -1,0 +1,20 @@
+---
+permalink: /identifierAuthority.ttl
+---
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+<https://linked.data.gov.au/def/data-roles/identifierAuthority>
+    a skos:Concept ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/addition> ;
+    rdfs:isDefinedBy <https://linked.data.gov.au/def/data-roles> ;
+    skos:definition "An agent responsible for the rules governing how identifiers are assigned and managed within an identification system."@en ;
+    skos:historyNote "Proposed by the Biodiversity Data Repository team in 2026 to describe the authority behind identifiers represented by RDF datatypes."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/data-roles> ;
+    skos:prefLabel "identifier authority"@en ;
+    skos:scopeNote "Use this role for the agent that governs the identifier system. Publishing a dataset, supplying records or defining an RDF datatype alone does not establish this responsibility."@en ;
+    skos:topConceptOf <https://linked.data.gov.au/def/data-roles> ;
+    schema:contributor <https://linked.data.gov.au/org/bdr-team> ;
+.
